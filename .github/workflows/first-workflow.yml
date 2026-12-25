@@ -1,2 +1,8 @@
 name: code lint 
 on: workflow_dispatch
+jobs:
+  lint-verification:
+    runs-on: ubuntu-latest
+    steps:
+      - name: check lint formatter
+        run:
